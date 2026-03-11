@@ -1,0 +1,25 @@
+body{
+font-family: Arial;
+padding:15px;
+width:300px;
+}
+
+textarea, input{
+width:100%;
+margin-top:5px;
+margin-bottom:10px;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#4CAF50;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+#status{
+margin-top:10px;
+font-size:13px;
+}
